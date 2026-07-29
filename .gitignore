@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# VS Code
+.vscode/
+
+# User-specific files
+*.user
+*.suo
+
+# SQL deployment outputs
+deploy-script.sql
+deploy-report.xml
+*.publish.xml
